@@ -91,7 +91,7 @@ export default function AboutSection() {
         <div className="rv rv-left">
           <p>
             I&rsquo;m <strong>Juan Kuganda</strong>, an informatics undergrad
-            at <strong>Universitas Tadulako</strong> (class of 2027, GPA 3.89)
+            at <strong>Universitas Tadulako</strong> (class of 2027, GPA 3.72)
             and a <strong>front-end developer</strong> who also designs.{" "}
             <strong>JavaScript</strong> is my home language - React, Next.js,
             and Tailwind on top of it. Three years of UI/UX and graphic design
@@ -184,7 +184,7 @@ export default function AboutSection() {
           <div className="resume-row">
             <div>
               <div className="r-title">B.Sc. Informatics</div>
-              <div className="r-sub">Universitas Tadulako · GPA 3.89</div>
+              <div className="r-sub">Universitas Tadulako · GPA 3.72</div>
             </div>
             <div className="r-date">2023 – 2027</div>
           </div>
